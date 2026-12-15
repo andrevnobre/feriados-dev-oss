@@ -3,6 +3,48 @@ import type { ChangelogEntry } from '@/types/changelog';
 
 export const CHANGELOG_ENTRIES: ChangelogEntry[] = [
   {
+    "id": "2026-12-15-atualizar-eventos-de-impacto-confirmados-de-2027",
+    "date": "2026-12-15",
+    "type": "improvement",
+    "title": "Atualizar eventos de impacto confirmados de 2027",
+    "summary": "Atualiza o GP de São Paulo de 2027 para confirmado, adiciona The Town e a Copa",
+    "body_md": "Atualiza o GP de São Paulo de 2027 para confirmado, adiciona The Town e a Copa\ndo Mundo Feminina da FIFA com datas oficiais e corrige as datas locais do\nFestival de Parintins e do Círio de Nazaré. Os registros permanecem como eventos\nde impacto e não são classificados como feriados.",
+    "tags": [
+      "api",
+      "data",
+      "oss"
+    ],
+    "url": null
+  },
+  {
+    "id": "2026-12-15-adicionar-feriados-e-eventos-de-impacto-de-2028",
+    "date": "2026-12-15",
+    "type": "improvement",
+    "title": "Adicionar feriados e eventos de impacto de 2028",
+    "summary": "Adiciona a cobertura de 2028 para feriados nacionais, estaduais e municipais",
+    "body_md": "Adiciona a cobertura de 2028 para feriados nacionais, estaduais e municipais\nexistentes na base, incluindo 4.963 datas municipais recorrentes. Datas móveis\nforam calculadas a partir da Páscoa de 2028. Pontos facultativos federais são\nidentificados como projeções até a publicação da portaria anual do MGI.\n\nInclui eventos comerciais, culturais e cívicos de 2028. Eventos com datas ainda\nnão publicadas pelos organizadores permanecem como `tentative` e serão\natualizados quando houver calendário oficial.",
+    "tags": [
+      "api",
+      "data",
+      "oss"
+    ],
+    "url": null
+  },
+  {
+    "id": "2026-09-26-atualizar-eventos-comerciais-e-lollapalooza-2027",
+    "date": "2026-09-26",
+    "type": "improvement",
+    "title": "Atualizar eventos comerciais e Lollapalooza 2027",
+    "summary": "Inclui Dia das Mães e Dia dos Pais de 2027 no catálogo de eventos de impacto",
+    "body_md": "Inclui Dia das Mães e Dia dos Pais de 2027 no catálogo de eventos de impacto\ncomercial e atualiza o Lollapalooza Brasil de 2027 para confirmado, com local e\ndatas oficiais. Esses registros não são feriados.",
+    "tags": [
+      "api",
+      "data",
+      "oss"
+    ],
+    "url": null
+  },
+  {
     "id": "2026-08-24-versao-oss-brasil-v1",
     "date": "2026-08-24",
     "type": "announcement",
